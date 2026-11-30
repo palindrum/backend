@@ -1,8 +1,8 @@
 # Learning Journal — Node.js + Express Mastery
 
-**Started:** YYYY-MM-DD  
+**Started:** 2026-11-30  
 **Current phase:** Phase 0  
-**Goal date for capstone Stage 7:** YYYY-MM-DD
+**Goal date for capstone Stage 7:** 2027-01-30
 
 ---
 
